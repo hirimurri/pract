@@ -27,7 +27,7 @@ public class Inventory {
         for (Product product : products) {
             if (product.getName().equalsIgnoreCase(name)) {
                 product.setQuantity(quantity);
-                return true
+                return true;
             }
         }
         return false;
