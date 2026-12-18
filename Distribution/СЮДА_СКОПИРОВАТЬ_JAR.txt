@@ -1,0 +1,1 @@
+После выполнения mvn clean package скопируйте target/inventory-app-1.0.jar в эту папку.

@@ -1,0 +1,1 @@
+Main-Class: ru.student.inventory.Main
